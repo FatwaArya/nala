@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+.wrangler/
+
+# Environment files (secrets)
+.env
+.env.local
+.env.*.local
+.dev.vars
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Debug logs
+*.log
+debug-*
+
+# Supabase local state (contains project-ref, pooler-url, etc.)
+**/.temp/
+
+# Agent / AI tool config (optional, remove if you want these tracked)
+.agent/
+.agents/
+.claude/
+.cursor/
+skills-lock.json
+
+# Wrangler local state
+.wrangler/

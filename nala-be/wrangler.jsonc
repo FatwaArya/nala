@@ -1,0 +1,52 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nala-be",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-02-25",
+  // All secrets and environment variables should be set in .dev.vars for local development
+  // or via "wrangler secret put <NAME>" for production.
+  // See .dev.vars.example for the required variables.
+  "vars": {
+    "LANGGRAPH_API_URL": "http://127.0.0.1:8045",
+    "LANGCHAIN_MODEL": "gemini-3-flash",
+    "S3_REGION": "ap-southeast-1",
+    "S3_BUCKET": "clinical-audio"
+  },
+  // Secrets (set via "wrangler secret put <NAME>" or .dev.vars for local):
+  // - SUPABASE_SERVICE_ROLE_KEY
+  // - LANGCHAIN_API_KEY
+  // - DEEPGRAM_API_KEY
+  // - S3_ACCESS_KEY_ID, S3_SECRET_ACCESS_KEY (optional, for S3-compatible storage)
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  // "vars": {
+  //   "MY_VAR": "my-variable"
+  // },
+  // "kv_namespaces": [
+  //   {
+  //     "binding": "MY_KV_NAMESPACE",
+  //     "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  //   }
+  // ],
+  // "r2_buckets": [
+  //   {
+  //     "binding": "MY_BUCKET",
+  //     "bucket_name": "my-bucket"
+  //   }
+  // ],
+  // "d1_databases": [
+  //   {
+  //     "binding": "MY_DB",
+  //     "database_name": "my-database",
+  //     "database_id": ""
+  //   }
+  // ],
+  // "ai": {
+  //   "binding": "AI"
+  // },
+  // "observability": {
+  //   "enabled": true,
+  //   "head_sampling_rate": 1
+  // }
+}
