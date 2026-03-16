@@ -1,0 +1,27 @@
+# Copy this file to .dev.vars and fill in real values for local development.
+# Never commit .dev.vars — it contains secrets.
+#
+# For production: use "wrangler secret put <NAME>" for each secret.
+
+# Supabase
+SUPABASE_URL=https://your-project.supabase.co
+SUPABASE_ANON_KEY=your-supabase-anon-key
+SUPABASE_SERVICE_ROLE_KEY=your-supabase-service-role-key
+
+# LLM / LangChain
+LANGCHAIN_API_KEY=your-langchain-api-key
+
+# LangSmith (tracing & observability)
+LANGSMITH_TRACING=true
+LANGSMITH_ENDPOINT=https://api.smith.langchain.com
+LANGSMITH_API_KEY=your-langsmith-api-key
+LANGSMITH_PROJECT=nala
+
+# Deepgram (speech-to-text)
+DEEPGRAM_API_KEY=your-deepgram-api-key
+DEEPGRAM_CALLBACK_SECRET=your-deepgram-callback-secret
+
+# S3-compatible storage (Supabase Storage)
+S3_ENDPOINT=https://your-project.storage.supabase.co/storage/v1/s3
+S3_ACCESS_KEY_ID=your-s3-access-key-id
+S3_SECRET_ACCESS_KEY=your-s3-secret-access-key
